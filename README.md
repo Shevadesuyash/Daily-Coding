@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Shevadesuyash/Daily-Coding/tree/master/0001-two-sum) |
 | [0877-stone-game](https://github.com/Shevadesuyash/Daily-Coding/tree/master/0877-stone-game) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shevadesuyash/Daily-Coding/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Shevadesuyash/Daily-Coding/tree/master/2256-minimum-average-difference) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Shevadesuyash/Daily-Coding/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Shevadesuyash/Daily-Coding/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Shevadesuyash/Daily-Coding/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -133,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Shevadesuyash/Daily-Coding/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Shevadesuyash/Daily-Coding/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
